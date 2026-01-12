@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Weather Data API
 
 ## Project Overview
@@ -62,3 +63,7 @@ The weather table contains:
 
 ## Author
 Created as part of DevOps capstone project.
+=======
+# aniket.bhujbal
+Capstone projects for aniket.bhujbal@neuleap.ai
+>>>>>>> 123d56f1929164c4e7b7b90c114208af8118dda5
