@@ -1,69 +1,45 @@
-<<<<<<< HEAD
-# Weather Data API
+# Weather API Project
 
-## Project Overview
-This is a simple weather data API built using FastAPI and PostgreSQL. The project is containerized with Docker for easy deployment.
+## About
+This is my weather API project made using FastAPI and PostgreSQL. I learned to use Docker for this project.
 
-## Technologies Used
-- **FastAPI**: For building the REST API
-- **PostgreSQL**: Database for storing weather data
-- **Docker**: For containerization
-- **Docker Compose**: For managing multiple containers
+## What I Used
+- FastAPI - for making the API
+- PostgreSQL - database to store weather information
+- Docker - to run everything in containers
 
-## Project Structure
+## How to Run
+
+You need Docker installed on your computer.
+
+Steps:
+1. Open terminal in project folder
+2. Run this command:
 ```
-weather_api/
-├── app/
-│   ├── __init__.py
-│   ├── main.py          # Main application file
-│   ├── models.py        # Database models
-│   └── database.py      # Database configuration
-├── Dockerfile           # Docker configuration
-├── docker-compose.yml   # Docker Compose configuration
-└── requirements.txt     # Python dependencies
+docker-compose up --build
 ```
+3. Open browser and go to http://localhost:8000/docs
 
-## Setup Instructions
+## What the API Does
 
-### Prerequisites
-- Docker installed on your system
-- Docker Compose installed
+You can add, view, update and delete weather data.
 
-### Running the Application
-1. Clone this repository
-2. Navigate to the project directory
-3. Run the following command:
-   ```bash
-   docker-compose up --build
-   ```
-4. The API will be available at `http://localhost:8000`
-5. Access the API documentation at `http://localhost:8000/docs`
+**Endpoints:**
+- POST /weather/ - add weather data
+- GET /weather/ - see all weather data
+- GET /weather/{id} - get one weather record
+- PUT /weather/{id} - update weather record
+- DELETE /weather/{id} - delete weather record
 
-## API Endpoints
-- `POST /weather/` - Add new weather data
-- `GET /weather/` - Get all weather records
-- `GET /weather/{id}` - Get specific weather record by ID
-- `PUT /weather/{id}` - Update weather record
-- `DELETE /weather/{id}` - Delete weather record
+## Database
 
-## Features
-- CRUD operations for weather data
-- PostgreSQL database integration
-- Dockerized application
-- Auto-generated API documentation with Swagger UI
+The weather table has these fields:
+- id
+- city
+- temperature
+- humidity
+- description
+- timestamp
 
-## Database Schema
-The weather table contains:
-- id (Primary Key)
-- city (String)
-- temperature (Float)
-- humidity (Float)
-- description (String)
-- timestamp (DateTime)
-
-## Author
-Created as part of DevOps capstone project.
-=======
-# aniket.bhujbal
-Capstone projects for aniket.bhujbal@neuleap.ai
->>>>>>> 123d56f1929164c4e7b7b90c114208af8118dda5
+## Notes
+This project was created as part of my DevOps learning. I learned about FastAPI, PostgreSQL and Docker containerization.
